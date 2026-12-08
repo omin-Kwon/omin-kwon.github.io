@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Excited to share that **SketchSSM** has been selected for an **oral presentation** at the **NeurIPS 2026 LCFM Workshop**!
+Excited to share that **SketchSSM** has been selected as **one of 5 oral papers among 96 accepted papers** at the **NeurIPS 2026 LCFM Workshop**!
