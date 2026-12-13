@@ -3,10 +3,12 @@ design:
   theme: sb2nov
   page:
     size: a4
+    top_margin: 0.55in
+    bottom_margin: 0.5in
     show_footer: false
     show_top_note: false
   typography:
-    line_spacing: 0.66em
+    line_spacing: 0.61em
     alignment: left
     font_family:
       body: New Computer Modern
