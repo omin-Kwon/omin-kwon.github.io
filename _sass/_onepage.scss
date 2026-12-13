@@ -688,6 +688,11 @@ html {
     color: #a87400;
   }
 
+  .publication-distinction {
+    color: #c62828;
+    font-weight: 700;
+  }
+
   .news-inline-icon {
     display: inline-block;
     width: 34px;
@@ -897,6 +902,10 @@ html[data-theme="dark"] {
 
   .onepage-news .news-grand-prize {
     color: #e0b84d;
+  }
+
+  .onepage-news .publication-distinction {
+    color: #ff9292;
   }
 }
 
